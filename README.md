@@ -56,3 +56,6 @@ Only scan systems and ports that you own or have explicit permission to test.
 ## Project
 
 SENTRIX 2.0 - Python TCP Port Scanner
+## Application Preview
+
+![SENTRIX Dashboard](images/sentrix-dashboard.png)
